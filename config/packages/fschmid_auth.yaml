@@ -1,0 +1,9 @@
+fschmid_auth:
+    # This secret should be in your .env file later!
+    webhook_secret: '%env(resolve:WEBHOOK_SECRET)%'
+
+    idp:
+        enabled: true
+
+    sp:
+        enabled: false
